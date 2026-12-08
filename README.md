@@ -338,7 +338,8 @@ body {
 
 
 ## OUTPUT
-![alt text](image.png)
+<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/c2a36ef5-7dbc-4a41-94ff-d310d684a0e5" />
+
 
 
 
